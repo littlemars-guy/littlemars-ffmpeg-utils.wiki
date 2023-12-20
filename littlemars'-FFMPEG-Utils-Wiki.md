@@ -9,7 +9,7 @@ Note: This repository is currently in active development and is not considered s
 ***
 
 ## Table of Contents
-[About the Project](## About the Project)
+[About the Project](#About-the-Project)
 2) Features
 3) Installation
 4) Usage
