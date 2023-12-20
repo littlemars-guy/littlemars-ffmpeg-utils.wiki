@@ -9,7 +9,7 @@ Note: This repository is currently in active development and is not considered s
 ***
 
 ## Table of Contents
-1) About the Project
+[About the Project](## About the Project)
 2) Features
 3) Installation
 4) Usage
@@ -17,7 +17,7 @@ Note: This repository is currently in active development and is not considered s
 6) Contribution
 7) Notes
 
-## 1) About the Project
+## About the Project
 This GitHub repository contains a collection of Batch scripts designed to simplify and expedite video and audio conversion using FFMPEG on Windows. The scripts are intended to be conveniently placed in the "SendTo" folder, allowing users to quickly convert multimedia files to various presets with just a right-click.
 
 ## 2) Features
