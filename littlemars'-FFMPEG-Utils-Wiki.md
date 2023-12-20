@@ -9,10 +9,10 @@ Note: This repository is currently in active development and is not considered s
 ***
 
 ## Table of Contents
-1) [About the Project](#About-the-Project)
-2) [Features](#Features)
-3) [Installation](#Installation)
-3.1) [Automatic installation](#Automatic-installation)
+1. [About the Project](#About-the-Project)
+2. [Features](#Features)
+3. [Installation](#Installation)
+> [Automatic installation](#Automatic-installation)
 4) Usage
 5) Roadmap
 6) Contribution
